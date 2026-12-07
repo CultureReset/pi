@@ -1,11 +1,23 @@
-> **CultureReset fork of [earendil-works/pi](https://github.com/earendil-works/pi).** AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/earendil-works/pi).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[earendil-works/pi](https://github.com/earendil-works/pi)** (default branch `main`). Upstream describes itself as: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `d7296c0` (2026-09-15). Upstream `main` now has 4843 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/earendil-works/pi).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `5491f9b` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+### Other CultureReset branches
+
+These branches on this copy have CultureReset-style names. They are not the default branch and were not reviewed for this README: `claude/repo-code-analysis-y4n1k7`.
+
+The upstream README follows unchanged.
 
 ---
 
